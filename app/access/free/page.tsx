@@ -274,7 +274,7 @@ export default function FreeKeyPage() {
                 </div>
 
                 <Link
-                  href="/"
+                  href="/access"
                   className="block w-full text-center py-3 rounded-xl border border-zinc-800 hover:bg-zinc-900 text-xs font-medium text-zinc-300 transition"
                 >
                   Cek Status Key →
@@ -286,7 +286,7 @@ export default function FreeKeyPage() {
             {!keyData && (
               <div className="pt-3 border-t border-zinc-900 text-center">
                 <Link
-                  href="/"
+                  href="/access"
                   className="text-xs text-zinc-500 hover:text-zinc-300 transition"
                 >
                   ← Kembali ke Halaman Cek Key

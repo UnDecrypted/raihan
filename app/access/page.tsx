@@ -188,7 +188,7 @@ export default function Home() {
             <div className="pt-4 border-t border-zinc-900 flex items-center justify-between text-xs">
               <span className="text-zinc-500">Belum punya key?</span>
               <Link
-                href="/free"
+                href="/access/free"
                 className="text-white hover:underline font-medium transition"
               >
                 Ambil Free Key (24 Jam) →
